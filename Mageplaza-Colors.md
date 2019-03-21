@@ -1,0 +1,1 @@
+Find colors at https://github.com/mageplaza/module-core/blob/master/view/base/web/css/colors.css
